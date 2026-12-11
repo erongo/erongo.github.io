@@ -404,9 +404,13 @@ ol {
   margin-bottom: 1.6rem;
 }
 
-/* Connected-stack band (directly under the hero, for non-technical stakeholders) */
+/* Connected-stack band (directly under the hero, for non-technical
+   stakeholders). Centered, like the .cta-band idiom: the heading, the
+   max-width lede, the three benefit cells and the button all cascade
+   from this text-align (.btn is inline-flex). */
 .connect-band {
   padding: 2rem 1.5rem;
+  text-align: center;
 }
 
 .connect-head h2 {
@@ -421,7 +425,7 @@ ol {
   color: var(--text-secondary);
   font-size: 1rem;
   max-width: 40rem;
-  margin-bottom: 1.25rem;
+  margin: 0 auto 1.25rem;
 }
 
 .connect-grid {

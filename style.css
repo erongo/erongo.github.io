@@ -404,6 +404,47 @@ ol {
   margin-bottom: 1.6rem;
 }
 
+/* Connected-stack band (directly under the hero, for non-technical stakeholders) */
+.connect-band {
+  padding: 2rem 1.5rem;
+}
+
+.connect-head h2 {
+  font-size: 1.6rem;
+  font-weight: 700;
+  letter-spacing: -0.015em;
+  line-height: 1.25;
+  margin-bottom: 0.5rem;
+}
+
+.connect-head p {
+  color: var(--text-secondary);
+  font-size: 1rem;
+  max-width: 40rem;
+  margin-bottom: 1.25rem;
+}
+
+.connect-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+}
+
+.connect-grid h3 {
+  font-size: 0.95rem;
+  font-weight: 600;
+  margin-bottom: 0.3rem;
+}
+
+.connect-grid p {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+}
+
+.connect-cta {
+  margin-top: 1.5rem;
+}
+
 /* ──────────────────────────────────────────────
    Sections
    ────────────────────────────────────────────── */
@@ -1443,7 +1484,8 @@ ol {
     grid-template-columns: repeat(2, 1fr);
   }
 
-  .delivery-guards-grid {
+  .delivery-guards-grid,
+  .connect-grid {
     grid-template-columns: 1fr;
   }
 }

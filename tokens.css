@@ -1,0 +1,101 @@
+/* ==========================================================
+   Erongo design tokens — CANONICAL
+   erongo.net design language (light + dark).
+   Single source of truth: web-shared/tokens.css
+   VENDORED into:
+     - web-site/tokens.css (linked from web-site/index.html)
+     - every erongo tool's web dir (pulled in by base.css's
+       @import "tokens.css")
+   Do not edit app copies — edit web-shared/tokens.css and run
+   web-shared/sync.sh (drift guards fail on mismatch).
+   Re-theme the whole estate by changing --accent-custom (or the
+   base token values) below — site and tools follow together.
+   ========================================================== */
+
+:root {
+  /* Brand hook: override --accent-custom in app.css to re-theme
+     a whole tool. Every derived accent token follows from it. */
+  --accent-custom: #2563eb;
+
+  /* Surfaces */
+  --bg-primary: #ffffff;
+  --bg-surface: #f8f9fa;
+  --bg-elevated: #ffffff;
+  --bg-input: #ffffff;
+
+  /* Text */
+  --text-primary: #1f2937;
+  --text-secondary: #6b7280;
+  --text-tertiary: #9ca3af;
+  --text-inverse: #ffffff;
+
+  /* Accent */
+  --accent: var(--accent-custom);
+  --accent-hover: color-mix(in srgb, var(--accent-custom) 85%, #000000);
+  --accent-subtle: color-mix(in srgb, var(--accent-custom) 10%, #ffffff);
+  --accent-text: color-mix(in srgb, var(--accent-custom) 75%, #000000);
+
+  /* Semantic */
+  --success: #059669;
+  --success-subtle: #ecfdf5;
+  --warning: #d97706;
+  --warning-subtle: #fffbeb;
+  --danger: #dc2626;
+  --danger-subtle: #fef2f2;
+  --info: var(--accent);
+  --info-subtle: var(--accent-subtle);
+
+  /* Interactive */
+  --hover-bg: #f3f4f6;
+  --active-bg: #e5e7eb;
+  --focus-ring: color-mix(in srgb, var(--accent-custom) 25%, transparent);
+
+  /* Borders */
+  --border: #e5e7eb;
+  --border-strong: #d1d5db;
+  --border-focus: var(--accent);
+
+  /* Fonts */
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+
+  /* Elevation */
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+[data-theme="dark"] {
+  --accent-custom: #3b82f6;
+
+  --bg-primary: #1a1d21;
+  --bg-surface: #22262b;
+  --bg-elevated: #2a2f35;
+  --bg-input: #2a2f35;
+
+  --text-primary: #e5e7eb;
+  --text-secondary: #9ca3af;
+  --text-tertiary: #6b7280;
+  --text-inverse: #111827;
+
+  --accent: var(--accent-custom);
+  --accent-hover: color-mix(in srgb, var(--accent-custom) 85%, #ffffff);
+  --accent-subtle: color-mix(in srgb, var(--accent-custom) 15%, transparent);
+  --accent-text: var(--text-primary);
+
+  --success: #34d399;
+  --success-subtle: #0f2e23;
+  --warning: #fbbf24;
+  --warning-subtle: #2a2214;
+  --danger: #f87171;
+  --danger-subtle: #2e1215;
+  --info: var(--accent);
+  --info-subtle: var(--accent-subtle);
+
+  --hover-bg: #2a2f35;
+  --active-bg: #374151;
+  --focus-ring: color-mix(in srgb, var(--accent-custom) 35%, transparent);
+
+  --border: #374151;
+  --border-strong: #4b5563;
+  --border-focus: var(--accent);
+
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.4);
+}
